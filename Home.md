@@ -14,6 +14,6 @@ A grandes rasgos, el uso de memoria estática no cambia en tiempo de ejecución,
 
 ### ¿Cuáles son las características de cada una?
 En la memoria estática se guarda el programa compilado, así como los datos globales dentro del programa (datos usables en cualquier parte del programa), como lo son las funciones en librerías, estructuras, _#define's_; en la memoria dinámica se guardan aquellas variables declaradas dentro de funciones (variables locales), que se agregan al _Stack_, y las variables a las que se les ha asignado un espacio en memoria dinámica, que se guardan en el _heap_.
-![gráfico de memoria dinámica y estática]([[https://github.com/TallerDeLenguajes1/tl1-tp3-2024-Jasimus/recursos/Memoria_Dinámica.png|alt=octocat]])
+![gráfico de memoria dinámica y estática]([[https://github.com/TallerDeLenguajes1/tl1-tp3-2024-Jasimus/UTF-8/main/recursos/Memoria_Dinámica.png|alt=octocat]])
 ### ¿En qué casos se debe usar cada una?
 El usuario
